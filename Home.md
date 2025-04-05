@@ -26,7 +26,9 @@ La forma de contribuir será la siguiente:
 ![image](https://github.com/user-attachments/assets/10e6c1ad-64f0-43d8-8894-7706058927fa)
 
 2. Posteriormente, crear carpeta local en nuestro escritorio ejemplo "Evaluación Formativa". En dicha carpeta se debe abrir terminal Git para "clonar" enlace de repositorio como se muestra en imagen; con los comandos git clone https://github.com/Duoc-Airways/PokeAPI.git
+
 ![image](https://github.com/user-attachments/assets/ed3b0286-3821-4a51-b8a7-06cc7efcadc9)
+
 
 ![image](https://github.com/user-attachments/assets/d895fb66-7493-4fe6-8f1b-e1a9291ddb81)
 
