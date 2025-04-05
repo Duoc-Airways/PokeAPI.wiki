@@ -2,7 +2,7 @@
 
 En primer lugar, es tener claro el Workflow para contribuir se está utilizando el Modelo **"Ramas de Correción"**. El cual cuenta con 5 ramas en total, las cuales son: Main, Hotfix, Release, Develop y Feature; en donde solo Main y Develop serán ramas fijas.
 
-![](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=2637)
+![](![](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=2637))
 
 La forma de contribuir será la siguiente: 
 > Main siendo la rama principal, solo se le podrá hacer Push desde una rama Release.
