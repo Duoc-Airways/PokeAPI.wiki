@@ -40,17 +40,17 @@ Para poder contribuir en el proyecto, de acuerdo al modelo mencionado, se debe s
 
 ![image](https://github.com/user-attachments/assets/d895fb66-7493-4fe6-8f1b-e1a9291ddb81)
 
-> Comenzamos con los comandos **git checkout develop** y posteriormente crear la rama temporal feature: **git checkout -b feature/getPokemon**.
-> Una vez se hayan realizado los cambios, se deben guardar con los siguientes comandos.
-> > git add . (el punto debe ir separado de "add" esto añadirá todos los cambios que realizaste).
-> > git commit -m "feat: se implementó función para obtener Pokémon" (el "-m" es para añadir un mensaje. Siempre debe ser preciso y conciso).
-> Posteriormente, se debe subir al repositorio remoto, con el comando: git push origin feature/getPokemon.
-> Después, se debe realizar un PR (Pull Request) desde la web de Github. Desde la rama feature/getPokemon hacia develop, y una vez aprobado se encontrará en Develop.
-> Ahora necesitarás crear una rama Release para poder pasar a producción los cambios, por ejemplo con el comando: git checkout -b release/v2.0. Posteriormente subir los cambios: git push origin release/v2.0
-> Para finalizar, Desde Github realizar un Pull Request o también se puede realizar con comandos.
+> - Comenzamos con los comandos **git checkout develop** y posteriormente crear la rama temporal feature: **git checkout -b feature/getPokemon**.
+> - Una vez se hayan realizado los cambios, se deben guardar con los siguientes comandos.
+> > - git add . (el punto debe ir separado de "add" esto añadirá todos los cambios que realizaste).
+> > - git commit -m "feat: se implementó función para obtener Pokémon" (el "-m" es para añadir un mensaje. Siempre debe ser preciso y conciso).
+> - Posteriormente, se debe subir al repositorio remoto, con el comando: git push origin feature/getPokemon.
+> - Después, se debe realizar un PR (Pull Request) desde la web de Github. Desde la rama feature/getPokemon hacia develop, y una vez aprobado se encontrará en Develop.
+> - Ahora necesitarás crear una rama Release para poder pasar a producción los cambios, por ejemplo con el comando: git checkout -b release/v2.0. Posteriormente subir los cambios: git push origin release/v2.0
+> - Para finalizar, Desde Github realizar un Pull Request o también se puede realizar con comandos.
 
-¿Cómo solucionar un problema en Producción con rama Hotfix?
-> Esto se realizará exclusivamente en emergencias, cuyo error en producción sea crítico. Para comenzar, se utilizarán los siguientes comandos: git checkout main
+**¿Cómo solucionar un problema en Producción con rama Hotfix?**
+> - Esto se realizará exclusivamente en emergencias, cuyo error en producción sea crítico. Para comenzar, se utilizarán los siguientes comandos: git checkout main
 git checkout -b hotfix/fix-nombre-error
 > Una vez se haya arreglado el error, se ejecutan los comandos "git add ." y "git commit -m "fix: se corrige error urgente (descripción) en producción""
 > y se finaliza con el comando "git push origin hotfix/fix-nombre-error"
