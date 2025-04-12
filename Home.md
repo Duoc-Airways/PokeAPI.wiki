@@ -6,6 +6,7 @@ En primer lugar, es tener claro el Workflow para contribuir se está utilizando 
 
 Explicación de ramas:
 > Main: rama principal, es la que maneja la versión en producción.
+
 > Hotfix: rama para corregir errores críticos exclusivamente en rama Main
 > Release: rama previa a Main para preparar la versión que saldrá a producción..
 > Develop: En esta rama se realiza el desarrollo (se trabajará como la base para los Features).
