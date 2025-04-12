@@ -5,12 +5,11 @@ En primer lugar, es tener claro el Workflow para contribuir se está utilizando 
 ![](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=2637)
 
 Explicación de ramas:
-> Main: rama principal, es la que maneja la versión en producción.
-
-> Hotfix: rama para corregir errores críticos exclusivamente en rama Main
-> Release: rama previa a Main para preparar la versión que saldrá a producción..
-> Develop: En esta rama se realiza el desarrollo (se trabajará como la base para los Features).
-> Feature: ramas temporales para implementar nuevas características/funcionalidades.
+> - Main: rama principal, es la que maneja la versión en producción.
+> - Hotfix: rama para corregir errores críticos exclusivamente en rama Main
+> - Release: rama previa a Main para preparar la versión que saldrá a producción..
+> - Develop: En esta rama se realiza el desarrollo (se trabajará como la base para los Features).
+> - Feature: ramas temporales para implementar nuevas características/funcionalidades.
 
 Restricciones y Métricas:
 > - No se hará uso de rama Hotfix para rama Develop u otra rama que no sea Main.
