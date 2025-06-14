@@ -3,31 +3,34 @@ Explicación del modelo de ramas (`main`, `develop`, `feature`, etc.) y cómo co
 
 En primer lugar, es tener claro el Workflow para contribuir se está utilizando el Modelo **"Ramas de Correción"**. El cual cuenta con 5 ramas en total, las cuales son: Main, Hotfix, Release, Develop y Feature; en donde solo Main y Develop serán ramas fijas.
 
-![](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=2637)
+## 🌳 Modelo de Ramas
 
-Explicación de ramas:
-> - Main: rama principal, es la que maneja la versión en producción.
-> - Hotfix: rama para corregir errores críticos exclusivamente en rama Main
-> - Release: rama previa a Main para preparar la versión que saldrá a producción..
-> - Develop: En esta rama se realiza el desarrollo (se trabajará como la base para los Features).
-> - Feature: ramas temporales para implementar nuevas características/funcionalidades.
+Contamos con 5 tipos de ramas:
 
-Restricciones y Métricas:
-> - No se hará uso de rama Hotfix para rama Develop u otra rama que no sea Main.
-> - No se hará Push desde rama Develop o Feature a rama Main, esto solo se hará a través de Rama Release.
-> - No está permitido realizar Force Pushes
-> - Solo los usuarios con permiso especial podrán hacer Bypass a las siguientes restricciones: Crear, hacer update o eliminar ramas, etiquetas, etc.
-> - Es estrictamente necesario que los commits estén firmados, deben estar con sus credenciales verificadas y que sean autorizadas.
-> - Se requiere hacer un pull request antes de realizar un mergin. Esto además. requerirá la aprobación de al menos una persona más del equipo del 
-    proyecto. Y además, se deben resolver todas las discusiones o inconvenientes que genere el código antes de hacer un merge.
-> - Al momento de implementar nuevas características, se debe realizar un Pull Request.
-> - Main siendo la rama principal, solo se le podrán implementar nuevas características desde una rama Release.
-> - En caso de emergencia y tener que reparar un error en producción, se recurrirá a una rama Hotfix, para reparar dicho error y hacer Push a rama Main. 
-    Esto solo será en casos urgentes, y la rama Hotfix solo hará push a ramas Main y Develop.
-> - Cuando se deba hacer una integración hacia el Main, se debe en primera instancia a crear una rama Release y posteriormente enviar nuevas 
-    funcionalidades a rama Main.
-> - Cuando se requiera agregar una nueva función o característica al proyecto, se debe crear una rama llamada Feature, en donde se trabaje y una vez 
-    finalizada se debe hacer Pull Request (PR) a rama Develop.
+- **`main`**: Rama principal, contiene la versión estable en producción.
+- **`develop`**: Rama base para desarrollo. Desde aquí se crean las ramas `feature` y `release`.
+- **`feature/`**: Ramas temporales para nuevas funcionalidades. Se basan en `develop`.
+- **`release/`**: Preparan cambios para pasar de `develop` a `main`. Se usan para revisión y testing.
+- **`hotfix/`**: Se usan solo para corregir errores urgentes directamente en `main`.
+
+![Modelo de Ramas](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=2637)
+
+---
+
+## 🛑 Reglas y restricciones
+
+> ✅ **Obligatorio:**
+- Todos los commits deben estar firmados y autorizados.
+- Pull Requests (PR) deben ser aprobados por otro miembro del equipo.
+- Resolver todos los comentarios antes del merge.
+
+> 🔒 **Restricciones:**
+- No se permite hacer `push` directo a `main`.
+- No se permite usar `hotfix` sobre `develop`.
+- Solo `release/` puede hacer merge hacia `main`.
+- No se permiten `force push`.
+
+---
 
 La forma de contribuir será la siguiente: 
 1. En primer lugar, se debe ir al home principal del repositorio, y copiar el enlace como se ve en la imagen. 
@@ -56,6 +59,12 @@ git checkout -b hotfix/fix-nombre-error
 > Una vez se haya arreglado el error, se ejecutan los comandos "git add ." y "git commit -m "fix: se corrige error urgente (descripción) en producción""
 > y se finaliza con el comando "git push origin hotfix/fix-nombre-error"
  
+**Lanzar Cambios a Producción🚀
+
+git checkout develop
+git pull origin develop
+git checkout -b release/v1.0
+git push origin release/v1.0
 
 
 
