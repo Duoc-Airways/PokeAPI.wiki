@@ -8,11 +8,11 @@ PokeAPI es una API educativa que permite consultar, filtrar y visualizar informa
 
 ## 📌 ¿Qué encontrarás en esta Wiki?
 
-- 🔧 [Guía para contribuir](./Home)  
-  Explicación del modelo de ramas (`main`, `develop`, `feature`, etc.) y cómo colaborar mediante Pull Requests.
-
 - 📁 [Estructura del proyecto](./Estructura-del-Proyecto)  
   Explicación clara de carpetas y archivos del backend, frontend y documentación.
+
+- 🔧 [Guía para contribuir](./Home)  
+  Explicación del modelo de ramas (`main`, `develop`, `feature`, etc.) y cómo colaborar mediante Pull Requests.
 
 - ⚙️ [Tecnologías utilizadas](./Tecnologias)  
   Descripción de herramientas, frameworks y librerías usadas en el proyecto.
