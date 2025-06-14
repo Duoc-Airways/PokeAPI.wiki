@@ -1,0 +1,1 @@
+Explicación del modelo de ramas (`main`, `develop`, `feature`, etc.) y cómo colaborar mediante Pull Requests.
